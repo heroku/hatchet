@@ -16,10 +16,10 @@ module Hatchet
   end
 
   # This class is responsible for parsing hatchet.json into something
-  # meaninful.
+  # meaningful.
   class Config
     REPOS_DIR_NAME       = "repos" # the top level name of repos folder
-    REPOS_DIRECTORY_ROOT = '.'     # the the root directory where your repos folder will be stored
+    REPOS_DIRECTORY_ROOT = '.'     # the root directory where your repos folder will be stored
 
     attr_accessor :repos, :dirs
 
