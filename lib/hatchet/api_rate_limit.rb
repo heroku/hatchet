@@ -3,7 +3,7 @@
 # Not needed since rate throttling went directly into the platform-api gem.
 # This class is effectively now a no-op
 #
-# It's being left in as it's interface was public and it's hard-ish to
+# It's being left in as its interface was public and it's hard-ish to
 # deprecate/remove. Since it's so small there's not much value in removal
 # so it's probably fine to keep around for quite some time.
 class ApiRateLimit
