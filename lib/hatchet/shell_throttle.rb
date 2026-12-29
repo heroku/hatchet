@@ -3,7 +3,7 @@ module Hatchet
   #
   # Non-http calls can be rate-limited for example shell calls to `heroku run ` and `git push heroku`
   # this class provides an easy interface to leverage the rate throttling behavior baked into `PlatformAPI`
-  # for calls things that do not have a real associated web request
+  # for calls that do not have a real associated web request
   #
   # Example:
   #

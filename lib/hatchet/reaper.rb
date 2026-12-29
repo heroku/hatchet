@@ -146,7 +146,7 @@ module Hatchet
         message << "\nHalting deletion of older apps. Under limit."
         :stop
       else
-        raise "No such strategy: #{strategy}, plese use :stop_if_under_limit or :refresh_api_and_continue"
+        raise "No such strategy: #{strategy}, please use :stop_if_under_limit or :refresh_api_and_continue"
       end
 
       @reaper_throttle.call(max_sleep: TTL_MINUTES) do |sleep_for|

@@ -7,7 +7,7 @@ module Hatchet
     # Example:
     #
     #   time_now = DateTime.parse("2020-07-28T14:40:00Z")
-    #   age = AppAge.new(created_at: DateTIme.parse("2020-07-28T14:40:00Z"), time_now: time_now, ttl_minutes: 1)
+    #   age = AppAge.new(created_at: DateTime.parse("2020-07-28T14:40:00Z"), time_now: time_now, ttl_minutes: 1)
     #   age.in_minutes => 0.0
     #   age.too_young_to_die? # => true
     #   age.can_delete? # => false
